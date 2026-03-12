@@ -1,0 +1,49 @@
+h1 {
+    color: aqua;
+    text-align: center;
+    font-family: fantasy, serif;
+    font-size: 60px;
+
+}
+body {
+    background-color: burlywood;
+    text-align: center;
+}
+table, th, td {
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 25px;
+    margin: 50px auto;
+}
+.box {
+    width: 50%;
+    margin: 20px auto;
+    padding: 15px;
+    border: 3px solid black;
+    background-color: lightgray;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+}
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: teal;
+    color: white;
+    
+   
+}
+a {
+    margin-top: 15px;
+    font-size: 18px;
+    color: darkblue;
+    text-decoration: none;
+    background-color: lightyellow;
+    border: 3inline-block;
+    padding: 6px 6px;
+    margin: 20px auto;
+}
